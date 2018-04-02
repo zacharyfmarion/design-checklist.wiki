@@ -8,6 +8,10 @@ This is frontend code repo for the Design Checklist project, an attempt to provi
 
 See the repo's `README.md` on information about running the code locally.
 
+## Project Layout
+
+For information about the layout of the project visit [[Project Layout|Project Layout]]
+
 ## Hosting
 
 The project is currently hosted on a Duke CS VM. For more information see the [[Hosting Page|Hosting]].
