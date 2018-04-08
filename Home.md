@@ -19,3 +19,7 @@ The project is currently hosted on a Duke CS VM. For more information see the [[
 ## Tooling
 
 There is a fair amount of js tooling integrated into the repository. See the [[Tooling Page|Tooling]] for more information.
+
+## Analytics
+
+This repo uses Google Analytics to track the usage of different groups. See the [[Analytics Page|Analytics]] for more information.
