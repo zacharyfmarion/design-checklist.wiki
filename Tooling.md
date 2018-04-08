@@ -23,11 +23,11 @@ You can run the flow checker with `yarn flow`.
 
 ## Eslint
 
-Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`.
+Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`. You can manually lint with `yarn lint`, with runs `eslint --fix src` (fixing any easily rectified issues).
 
 ## Prettier
 
-[Prettier](https://prettier.io) is used for code formatting purposes. There is a git pre-commit hook that runs prettier on all the files to make sure that they are consistently formatted. It can also be manually run on all files with `yarn format`. Personally I also use a prettier plugin for my editor (VSCode) that runs on save. The configuration settings for prettier are found in the file `.prettierrc`.
+[Prettier](https://prettier.io) is used for code formatting purposes. There is a git pre-commit hook that runs prettier on all the files to make sure that they are consistently formatted. It can also be manually run on all files with `yarn format`. Personally I also use a prettier plugin for my editor (VSCode) that runs on save. The configuration settings for prettier are found in the file `.prettierrc`. Note that you can bypass the precommit hooks with `git commit --no-verify -m "commit message"`.
 
 ## Source Map Explorer
 
