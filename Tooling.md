@@ -1,0 +1,32 @@
+## Flow
+
+This project uses [Flow](https://flow.org/) types for static analysis purposes, but is not tightly integrated with Flow. For the most part it is used for prop type checking in component files. For example, a typical component will look like this:
+
+```js
+// ExampleComponent.js
+import * as React from 'react';
+
+type Props = {
+  title: string,
+  size: number,
+  data: Array<number>
+};
+
+class ExampleComponent extends React.Component<Props> {
+ // ... component details
+}
+
+export default ExampleComponent;
+```
+
+## Eslint
+
+Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`.
+
+## Prettier
+
+[Prettier](https://prettier.io) is used for code formatting purposes. There is a git pre-commit hook that runs prettier on all the files to make sure that they are consistently formatted. Personally I also use a prettier plugin for my editor (VSCode) that runs on save. The configuration settings for prettier are found in the file `.prettierrc`.
+
+## Source Map Explorer
+
+You can run `yarn analyze` to get a visualization of your bundle and a better idea of how much certain packages are affecting the applications performance. Currently it has not been optimized very much, but in the future code splitting and other perf techniques might be a good idea.
