@@ -4,6 +4,7 @@ This project uses [Flow](https://flow.org/) types for static analysis purposes, 
 
 ```js
 // ExampleComponent.js
+// @flow
 import * as React from 'react';
 
 type Props = {
