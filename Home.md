@@ -1,4 +1,4 @@
-Welcome to the design-checklist wiki!
+Welcome to the design-checklist wiki! Note that in the wiki I will be using `yarn` as the command for installing node modules and running commands. You can also use `npm`, they do the same thing.
 
 ## About
 
@@ -15,3 +15,7 @@ For information about the layout of the project visit [[Project Layout|Project L
 ## Hosting
 
 The project is currently hosted on a Duke CS VM. For more information see the [[Hosting Page|Hosting]].
+
+## Tooling
+
+There is a fair amount of js tooling integrated into the repository. See the [[Tooling Page|Tooling]] for more information.
