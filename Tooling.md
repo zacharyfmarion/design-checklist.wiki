@@ -31,4 +31,4 @@ Linting for the project is integrated with eslint, and should show up in the con
 
 ## Source Map Explorer
 
-You can run `yarn analyze` to get a visualization of your bundle and a better idea of how much certain packages are affecting the applications performance. Currently it has not been optimized very much, but in the future code splitting and other perf techniques might be a good idea.
+You can run `yarn analyze` to get a visualization of your bundle and a better idea of how much certain packages are affecting the applications performance. Currently it has not been optimized very much, but in the future code splitting and other perf techniques might be a good idea. You can run it with `yarn analyze`, but note that you need to run `yarn build` first to generate a production build. One dependency that really should go is `brace`, which provides a code editor that is only used in the `TutorialModal` but takes up 15% of the bundle.
