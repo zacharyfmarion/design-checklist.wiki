@@ -19,6 +19,8 @@ class ExampleComponent extends React.Component<Props> {
 export default ExampleComponent;
 ```
 
+You can run the flow checker with `yarn flow`.
+
 ## Eslint
 
 Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`.
