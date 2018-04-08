@@ -15,7 +15,12 @@ import GoogleAnalytics from 'helpers/analytics';
 
 GoogleAnalytics.event({
   category: 'Interaction',
-  action: 'entered project name',
-  label: app.projectName,
+  action: 'user clicked on x',
+  label: 'label',
+  value: 12,
 });
 ```
+
+## Button events
+
+Clicks to the `<Button />` component are automatically sent to Google Analytics provided the component is supplied at the very least an `action` prop. You can also supply a label and value.
