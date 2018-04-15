@@ -32,7 +32,7 @@ The files are organized in this way so that we can do `import MyComponent from '
 
 All folders that are the direct child of the src folder can be referred to absolutely in imports. For example, from any file, we can do:
 
-```
+```js
 // import a store
 import UiStore from 'stores/UiStore';
 // import a scene
