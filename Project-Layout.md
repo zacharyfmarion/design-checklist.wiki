@@ -28,7 +28,7 @@ MyComponent/
 
 The files are organized in this way so that we can do `import MyComponent from './components/MyComponent` and NOT `import MyComponent from ./components/MyComponent/MyComponent`, which is ugly and redundant. We also don't want to just put the component code in `index.js`, which would solve the import problem but all the component files would be named `index.js` and they would be impossible to work with.
 
-## Root Directory Imports
+### Root Directory Imports
 
 All folders that are the direct child of the src folder can be referred to absolutely in imports. For example, from any file, we can do:
 
