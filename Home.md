@@ -23,3 +23,7 @@ There is a fair amount of js tooling integrated into the repository. See the [[T
 ## Analytics
 
 This repo uses Google Analytics to track the usage of different groups. See the [[Analytics Page|Analytics]] for more information.
+
+## Analytics
+
+This repo caches some of the data that is passed to it from the API. See the [[Caching Page|Caching]] for more information.
