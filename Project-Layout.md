@@ -56,4 +56,4 @@ Stores are javascript classes that follow Mobx's specification. These stores are
 
 ### Types
 
-Types would theoretically contain flow type declarations for the project, but has not really been utilized so far. In this project flow is mainly used for prop validation.
+Types would theoretically contain flow type declarations shared between multiple files for the project, but has not really been utilized so far.
