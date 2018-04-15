@@ -1,6 +1,6 @@
 ## Flow
 
-This project uses [Flow](https://flow.org/) types for static analysis purposes, but is not tightly integrated with Flow. For the most part it is used for prop type checking in component files. For example, a typical component will look like this:
+This project uses [Flow](https://flow.org/) types for static analysis purposes. For example, a typical component will look like this:
 
 ```js
 // ExampleComponent.js
@@ -13,7 +13,11 @@ type Props = {
   data: Array<number>
 };
 
-class ExampleComponent extends React.Component<Props> {
+type State = {
+  active: boolean,
+}
+
+class ExampleComponent extends React.Component<Props, State> {
  // ... component details
 }
 
@@ -24,7 +28,7 @@ You can run the flow checker with `yarn flow`.
 
 ## Eslint
 
-Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`. You can manually lint with `yarn lint`, with runs `eslint --fix src` (fixing any easily rectified issues).
+Linting for the project is integrated with eslint, and should show up in the console if you run `yarn start`. You can manually lint with `yarn lint`, which runs `eslint --fix src` (fixing any easily rectified issues and displaying the rest).
 
 ## Prettier
 
