@@ -1,3 +1,7 @@
+## ES6
+
+This project uses babel to transpile es6 code split into files into a single js bundle that is optimized for production. Some proposed features of the es7 spec, such as async-await and decorators, are also available, and used throughout the repository.
+
 ## Flow
 
 This project uses [Flow](https://flow.org/) types for static analysis purposes. For example, a typical component will look like this:
