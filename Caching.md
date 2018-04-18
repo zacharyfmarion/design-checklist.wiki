@@ -18,3 +18,5 @@ if (cachedTest) {
   console.log(data); // "this is a test"
 }
 ```
+
+Note that if you add more caching, make sure to update the `clearProject()` function in `AppStore.js` so that it does not bleed into other project sessions.
