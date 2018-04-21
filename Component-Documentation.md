@@ -1,0 +1,1 @@
+Component documentation is dynamically generated with [React docgen](https://github.com/reactjs/react-docgen). You can access the documentation [here](http://zacharyfmarion.io/design-checklist/#/).
