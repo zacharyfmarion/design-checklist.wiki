@@ -1,1 +1,1 @@
-All documentation is generated with [Docsify](https://docsify.js.org/#/) and can be found [here](http://zacharyfmarion.io/design-checklist).
+All documentation is generated with [Docsify](https://docsify.js.org/#/) and can be found [here](http://zacharyfmarion.io/design-checklist). A static version of the documetation can also be read in the repo itself [here](https://github.com/zacharyfmarion/design-checklist/tree/master/docs).
